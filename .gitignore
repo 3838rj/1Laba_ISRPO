@@ -1,0 +1,30 @@
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Логи
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Файлы IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Бинарные файлы
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Архивы
+*.zip
+*.rar
+*.7z
+
+
